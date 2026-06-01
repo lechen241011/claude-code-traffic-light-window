@@ -1,0 +1,3 @@
+# 无需额外依赖，Python 3 自带 tkinter 即可运行。
+# 如果打包为 exe，需要：pip install pyinstaller
+pyinstaller>=6.0.0

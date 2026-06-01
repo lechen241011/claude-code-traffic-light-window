@@ -1,0 +1,16 @@
+dist/
+build/
+*.spec
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.backup
+
+# 本地配置
+.claude/
